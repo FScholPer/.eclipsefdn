@@ -1334,7 +1334,7 @@ orgs.newOrg('automotive.score', 'eclipse-score') {
       ],
     },
 
-    newScoreRepo('mcp-servers') {
+    newScoreRepo('mcp-servers', pages = true) {
       description: "Repository for MCP servers",
     },
 
