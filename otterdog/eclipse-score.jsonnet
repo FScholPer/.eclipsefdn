@@ -252,7 +252,9 @@ orgs.newOrg('automotive.score', 'eclipse-score') {
     description: "",
     discussion_source_repository: "eclipse-score/score",
     has_discussions: true,
-
+    security_managers+: [
+      "security-team",
+    ],
     custom_properties+: [
       # This is used to categorize repositories for the auto-generated organization README file.
       # The subcategory is optional and can be used to further categorize repositories. For example, "infrastructure.bazel" or "modules.communication".
@@ -449,6 +451,13 @@ orgs.newOrg('automotive.score', 'eclipse-score') {
         "PiotrKorkus",
         "AlexanderLanin",
       ],
+    },
+    orgs.newTeam('security-team') {
+      description: "Triages security alerts and vulnerability reports",
+       members+: [
+       "masc2023",
+       "pandado",
+       ]
     },
   ],
   variables+: [
