@@ -126,7 +126,7 @@ local newScoreRepo(name, pages = false, category = null, subcategory = null) =
   orgs.newRepo(name) {
     // These are disabled by default
     dependabot_security_updates_enabled: true,
-
+    private_vulnerability_reporting_enabled: true,
     // Default: Squash only.
     // More details: https://eclipse-score.github.io/score/main/contribute/general/git.html
     allow_rebase_merge: false,
@@ -456,7 +456,7 @@ orgs.newOrg('automotive.score', 'eclipse-score') {
       description: "Triages security alerts and vulnerability reports",
        members+: [
        "masc2023",
-       "pandado",
+       "pandaedo",
        ]
     },
   ],
