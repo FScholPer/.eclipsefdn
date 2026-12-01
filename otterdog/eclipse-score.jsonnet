@@ -1402,10 +1402,6 @@ orgs.newOrg('automotive.score', 'eclipse-score') {
       ],
     },
 
-    newDependableElementRepo('scrample') {
-      description: "Repository for example component",
-    },
-
     newScoreRepo('dev_playground') {
       description: "Repository for developer tools and playground",
     },
@@ -1627,6 +1623,11 @@ orgs.newOrg('automotive.score', 'eclipse-score') {
           deployment_branch_policy: "selected",
         },
       ],
+    },
+
+    newDependableElementRepo('scrample') {
+      archived: true,
+      description: "Repository for example component",
     },
 
     newInfrastructureTeamRepo('toolchains_gcc', subcategory = "toolchains") {
